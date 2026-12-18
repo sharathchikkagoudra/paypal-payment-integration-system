@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVault | Electronics Store</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="/index.html" class="brand">Tech<span>Vault</span></a>
+            <nav class="nav-links">
+                <a href="#products">Products</a>
+                <span class="badge-secure">🔒 PayPal Buyer Protection</span>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Upgrade Your Everyday Setup</h1>
+            <p>Premium audio, mechanical keyboards, and workspace essentials with instant PayPal checkout.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div id="status" class="status-banner" hidden></div>
+        <section id="receipt-container" class="receipt-wrapper" hidden></section>
+
+        <div class="section-header">
+            <h2>Featured Products</h2>
+            <span id="product-count" class="product-count"></span>
+        </div>
+
+        <div id="products" class="product-grid">Loading products...</div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TechVault Demo Store • Powered by PayPal Checkout</p>
+    </footer>
+
+    <script src="/app.js" defer></script>
+</body>
+</html>
